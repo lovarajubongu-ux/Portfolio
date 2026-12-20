@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="Portfolio of B. Lova Raju, an aspiring software developer and Computer Science student at NSRIT.">
+  <title>B. Lova Raju | Aspiring Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <canvas class="particle-canvas" aria-hidden="true"></canvas>
+  <div class="page-glow page-glow--top" aria-hidden="true"></div>
+  <div class="page-glow page-glow--bottom" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="B. Lova Raju home">
+        <span class="brand-mark">LR</span>
+        <span class="brand-name">Lova Raju<span class="brand-period">.</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="primary-menu">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE TO LEARN &amp; COLLABORATE</p>
+        <h1 id="hero-title">Hello, I’m<br><span class="gradient-text">B. Lova Raju</span></h1>
+        <p class="hero-role"><span id="typing-title">Aspiring Software Developer</span><span class="typing-cursor" aria-hidden="true"></span></p>
+        <p class="hero-description">Building my skills, exploring technology, and creating meaningful software solutions.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View My Projects <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="resume/resume.pdf" download="B_Lova_Raju_Resume.pdf">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 16v4h14v-4"/></svg>
+            Download Resume
+          </a>
+        </div>
+        <div class="hero-socials" aria-label="Social profiles">
+          <a class="social-link" href="https://github.com/lovarajubongu-ux" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.23-1.65-1.23-1.65-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.61 1.22 3.25.93.1-.72.39-1.22.7-1.5-2.48-.28-5.09-1.24-5.09-5.51 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.28-2.61 5.22-5.1 5.5.4.35.75 1.03.75 2.08v3.1c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+            GitHub
+          </a>
+          <span class="social-divider" aria-hidden="true"></span>
+          <a class="social-link" href="https://www.linkedin.com/in/lova-raju-bongu-69686640b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.9H4.96V9.33h2.97v9.57ZM6.45 8.02a1.72 1.72 0 1 1 .02-3.44 1.72 1.72 0 0 1-.02 3.44ZM19.04 18.9h-2.96v-4.65c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.78V9.33h2.84v1.31h.04c.39-.75 1.36-1.55 2.8-1.55 2.99 0 3.58 1.97 3.58 4.53v5.28Z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-orbit portrait-orbit--one" aria-hidden="true"></div>
+        <div class="portrait-orbit portrait-orbit--two" aria-hidden="true"></div>
+        <div class="portrait-frame">
+          <img class="profile-image" src="images/profile.png" alt="B. Lova Raju, aspiring software developer" width="840" height="840">
+        </div>
+        <div class="float-card float-card--top"><span class="float-icon">✦</span><span>Curious by nature<br><strong>Learning every day</strong></span></div>
+        <div class="float-card float-card--bottom"><span class="float-icon float-icon--blue">⌘</span><span>Computer Science<br><strong>Student · NSRIT</strong></span></div>
+        <span class="hero-coordinate" aria-hidden="true">17° 43' N · 83° 10' E</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section section-space shell" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2 id="about-title">Curiosity meets <span class="gradient-text">code.</span></h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-card glass-card reveal">
+          <div class="section-symbol" aria-hidden="true">&lt;/&gt;</div>
+          <h3>Hi, I’m Lova Raju.</h3>
+          <p>B.Tech student specializing in Computer Science and Engineering (CSM), with an interest in software development and building practical applications. Familiar with C, Python, Java, HTML, CSS, JavaScript, Flask, and SQL. A quick learner who values problem-solving, teamwork, and continuous improvement.</p>
+          <p class="about-note">I enjoy turning ideas into practical projects and steadily growing my skills along the way.</p>
+        </article>
+        <div class="about-facts reveal">
+          <article class="fact-card glass-card">
+            <span class="fact-number">9.3<span>/10</span></span>
+            <span class="fact-label">Current CGPA</span>
+          </article>
+          <article class="fact-card glass-card">
+            <span class="fact-number">2029</span>
+            <span class="fact-label">Expected graduation</span>
+          </article>
+          <article class="fact-card glass-card fact-card--wide">
+            <span class="fact-icon" aria-hidden="true">⌖</span>
+            <span><strong>Focused on growth</strong><small>Learning through coursework, collaboration, and hands-on projects.</small></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-space shell" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WHAT I’M LEARNING</p>
+        <h2 id="skills-title">My technical <span class="gradient-text">toolkit.</span></h2>
+        <p class="section-intro">The tools and technologies I’ve been exploring—growing with every project.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card glass-card reveal">
+          <span class="skill-icon skill-icon--purple" aria-hidden="true">01</span>
+          <h3>Programming</h3>
+          <div class="tag-list"><span>C</span><span>Python</span><span>Java</span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <span class="skill-icon skill-icon--blue" aria-hidden="true">02</span>
+          <h3>Web technologies</h3>
+          <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <span class="skill-icon skill-icon--pink" aria-hidden="true">03</span>
+          <h3>Python Flask Framework</h3>
+          <div class="tag-list"><span>Python with Flask</span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <span class="skill-icon skill-icon--green" aria-hidden="true">04</span>
+          <h3>Database</h3>
+          <div class="tag-list"><span>SQL</span><span>SQL Server</span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <span class="skill-icon skill-icon--orange" aria-hidden="true">05</span>
+          <h3>Development tools</h3>
+          <div class="tag-list"><span>VS Code</span><span>Git</span><span>GitHub</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-space shell" id="education" aria-labelledby="education-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+        <h2 id="education-title">Learning, <span class="gradient-text">step by step.</span></h2>
+      </div>
+      <div class="education-timeline">
+        <article class="education-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="education-card glass-card">
+            <div class="education-date">2025 — 2029 <span>EXPECTED</span></div>
+            <h3>Bachelor of Technology</h3>
+            <p class="education-school">NSRIT <span>·</span> Computer Science and Engineering (CSM)</p>
+            <div class="education-result"><span>Current CGPA</span><strong>9.3 / 10</strong></div>
+          </div>
+        </article>
+        <article class="education-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="education-card glass-card">
+            <div class="education-date">2025 <span>COMPLETED</span></div>
+            <h3>Intermediate</h3>
+            <p class="education-school">Sri Chaitanya Jnr College</p>
+            <div class="education-result"><span>Percentage</span><strong>96%</strong></div>
+          </div>
+        </article>
+        <article class="education-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="education-card glass-card">
+            <div class="education-date">2023 <span>COMPLETED</span></div>
+            <h3>SSC — 10th Class</h3>
+            <p class="education-school">Saraswathi Vidya Vihar</p>
+            <div class="education-result"><span>Percentage</span><strong>93%</strong></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-space shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">IDEAS IN PROGRESS</p>
+        <h2 id="projects-title">Projects &amp; <span class="gradient-text">explorations.</span></h2>
+        <p class="section-intro">These projects are presented as concepts and planned scope, not as claims of completed functionality.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card glass-card reveal" aria-labelledby="attendance-project-title">
+          <div class="project-topline"><span class="project-index">PROJECT 01</span><span class="project-status"><i></i> Planned scope</span></div>
+          <div class="project-illustration project-illustration--attendance" aria-hidden="true">
+            <div class="mini-window"><span class="mini-dots">● ● ●</span><span class="mini-chart"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="mini-line"></span></div>
+            <span class="illustration-badge">ATTENDANCE</span>
+          </div>
+          <h3 id="attendance-project-title">Student Attendance<br>Management System</h3>
+          <p>A web application concept for managing student attendance and viewing attendance statistics.</p>
+          <h4>Planned features</h4>
+          <ul class="feature-list">
+            <li>Admin and student login</li>
+            <li>Student and subject-wise attendance records</li>
+            <li>Attendance percentage dashboard</li>
+            <li>SQL Server database integration</li>
+          </ul>
+          <div class="tag-list project-tags"><span>Python</span><span>Flask</span><span>HTML / CSS / JS</span><span>SQL Server</span></div>
+          <a class="repo-placeholder" href="https://github.com/lovarajubongu-ux" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile; replace with the Student Attendance Management System repository link">GitHub profile · replace with repository link <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card glass-card reveal" aria-labelledby="buildplan-project-title">
+          <div class="project-topline"><span class="project-index">PROJECT 02</span><span class="project-status project-status--purple"><i></i> Concept / planned scope</span></div>
+          <div class="project-illustration project-illustration--building" aria-hidden="true">
+            <div class="building-shape"><i></i><i></i><i></i><b></b></div>
+            <span class="building-grid"></span>
+            <span class="illustration-badge">BUILDPLAN AI</span>
+          </div>
+          <h3 id="buildplan-project-title">BuildPlan AI<br>Building Planner</h3>
+          <p>A hackathon project concept for exploring building layouts from plot dimensions and room requirements.</p>
+          <h4>Planned scope</h4>
+          <ul class="feature-list">
+            <li>Plot-size input and room planning</li>
+            <li>Building layout exploration</li>
+            <li>Multi-floor 3D visualization concept</li>
+            <li>Building exterior visualization</li>
+          </ul>
+          <div class="tag-list project-tags"><span>Python</span><span>Flask</span><span>HTML / CSS / JS</span><span>Three.js</span></div>
+          <a class="repo-placeholder" href="https://github.com/lovarajubongu-ux" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile; replace with the BuildPlan AI repository link">GitHub profile · replace with repository link <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-space shell" id="strengths" aria-labelledby="strengths-title">
+      <div class="strengths-panel glass-card reveal">
+        <div class="section-heading">
+          <p class="eyebrow">HOW I APPROACH MY WORK</p>
+          <h2 id="strengths-title">Good work starts with <span class="gradient-text">good habits.</span></h2>
+        </div>
+        <div class="strengths-list">
+          <div class="strength-item"><span>01</span><strong>Problem-solving</strong><i aria-hidden="true">↗</i></div>
+          <div class="strength-item"><span>02</span><strong>Quick learning</strong><i aria-hidden="true">↗</i></div>
+          <div class="strength-item"><span>03</span><strong>Teamwork</strong><i aria-hidden="true">↗</i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-space shell" id="objective" aria-labelledby="objective-title">
+      <div class="objective-card reveal">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <p class="eyebrow">WHERE I’M HEADED</p>
+        <h2 id="objective-title">My career objective</h2>
+        <p class="objective-copy">To develop strong software engineering skills, contribute to practical projects, and grow as a software developer in a collaborative environment.</p>
+        <span class="objective-line" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="section section-space shell" id="resume" aria-labelledby="resume-title">
+      <div class="resume-panel glass-card reveal">
+        <div class="resume-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M13 5h15l9 9v29H13a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M28 5v10h9M17 25h16M17 31h16M17 37h10"/></svg>
+        </div>
+        <div class="resume-copy">
+          <p class="eyebrow">MY RESUME</p>
+          <h2 id="resume-title">A closer look at <span class="gradient-text">my journey.</span></h2>
+          <p>The PDF resume supplied for this portfolio is ready to view or download. An editable DOCX file was not included.</p>
+        </div>
+        <a class="button button-primary" href="resume/resume.pdf" download="B_Lova_Raju_Resume.pdf">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 16v4h14v-4"/></svg>
+          Download PDF
+        </a>
+      </div>
+    </section>
+
+    <section class="section section-space shell" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">LET’S CONNECT</p>
+        <h2 id="contact-title">Have a question or <span class="gradient-text">an idea?</span></h2>
+        <p class="section-intro">I’m always glad to connect, learn, and explore opportunities to collaborate.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-details reveal">
+          <a class="contact-item glass-card" id="email-contact" href="mailto:lovarajubongu@gmail.com">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+            </span>
+            <span><small>Email me</small><strong>lovarajubongu@gmail.com</strong></span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-item glass-card" id="phone-contact" href="tel:9989396872">
+            <span class="contact-icon contact-icon--purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6.6 2h3l1.5 5-2 1.6a15 15 0 0 0 6.3 6.3l1.6-2 5 1.5v3c0 1.1-.9 2-2 2A18 18 0 0 1 4.6 4c0-1.1.9-2 2-2Z"/></svg>
+            </span>
+            <span><small>Call me</small><strong>9989396872</strong></span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-item glass-card" href="https://github.com/lovarajubongu-ux" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.23-1.65-1.23-1.65-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.61 1.22 3.25.93.1-.72.39-1.22.7-1.5-2.48-.28-5.09-1.24-5.09-5.51 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.28-2.61 5.22-5.1 5.5.4.35.75 1.03.75 2.08v3.1c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+            </span>
+            <span><small>Find me on</small><strong>GitHub</strong></span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-item glass-card" href="https://www.linkedin.com/in/lova-raju-bongu-69686640b" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon contact-icon--purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.9H4.96V9.33h2.97v9.57ZM6.45 8.02a1.72 1.72 0 1 1 .02-3.44 1.72 1.72 0 0 1-.02 3.44ZM19.04 18.9h-2.96v-4.65c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.78V9.33h2.84v1.31h.04c.39-.75 1.36-1.55 2.8-1.55 2.99 0 3.58 1.97 3.58 4.53v5.28Z"/></svg>
+            </span>
+            <span><small>Connect on</small><strong>LinkedIn</strong></span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <form class="contact-form glass-card reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="contact-name">Your name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" minlength="2" maxlength="80" required>
+            <span class="field-error" id="name-error"></span>
+          </div>
+          <div class="form-row">
+            <label for="contact-email">Email address</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="120" required>
+            <span class="field-error" id="email-error"></span>
+          </div>
+          <div class="form-row">
+            <label for="contact-subject">Subject</label>
+            <input id="contact-subject" name="subject" type="text" placeholder="What would you like to discuss?" minlength="2" maxlength="120" required>
+            <span class="field-error" id="subject-error"></span>
+          </div>
+          <div class="form-row">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." minlength="10" maxlength="2000" required></textarea>
+            <span class="field-error" id="message-error"></span>
+          </div>
+          <button class="button button-primary form-submit" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite">This form opens your email app; it does not send or store messages on this website.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner shell">
+      <a class="brand" href="#home">
+        <span class="brand-mark">LR</span>
+        <span class="brand-name">Lova Raju<span class="brand-period">.</span></span>
+      </a>
+      <p>© 2026 B. Lova Raju. All Rights Reserved.</p>
+      <a class="back-to-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  <a class="floating-top" href="#home" aria-label="Back to top">↑</a>
+</body>
+</html>
