@@ -5,6 +5,40 @@ const menuToggle = document.querySelector(".menu-toggle");
 const navMenu = document.querySelector(".nav-menu");
 const navLinks = [...document.querySelectorAll(".nav-link")];
 const backToTop = document.querySelector(".floating-top");
+const themeToggle = document.querySelector(".theme-toggle");
+const themeToggleLabel = themeToggle?.querySelector(".theme-toggle-label");
+const sunIcon = themeToggle?.querySelector(".theme-icon-sun");
+const moonIcon = themeToggle?.querySelector(".theme-icon-moon");
+const themeColor = document.querySelector('meta[name="theme-color"]');
+
+function applyTheme(theme) {
+  const isLight = theme === "light";
+  document.documentElement.dataset.theme = isLight ? "light" : "dark";
+  themeToggle?.setAttribute("aria-pressed", String(isLight));
+  themeToggle?.setAttribute("aria-label", `Switch to ${isLight ? "dark" : "light"} mode`);
+  if (themeToggleLabel) themeToggleLabel.textContent = isLight ? "Dark mode" : "Light mode";
+  if (sunIcon) sunIcon.hidden = isLight;
+  if (moonIcon) moonIcon.hidden = !isLight;
+  if (themeColor) themeColor.content = isLight ? "#f4f7fb" : "#080b14";
+}
+
+let savedTheme = "dark";
+try {
+  savedTheme = window.localStorage.getItem("portfolio-theme") || "dark";
+} catch (error) {
+  console.warn("Unable to read the saved theme preference.", error);
+}
+applyTheme(savedTheme);
+
+themeToggle?.addEventListener("click", () => {
+  const nextTheme = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  applyTheme(nextTheme);
+  try {
+    window.localStorage.setItem("portfolio-theme", nextTheme);
+  } catch (error) {
+    console.warn("Unable to save the theme preference.", error);
+  }
+});
 
 document.querySelectorAll(".skills-grid, .projects-grid").forEach((group) => {
   [...group.children].forEach((card, index) => {
