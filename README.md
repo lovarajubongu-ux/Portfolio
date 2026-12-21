@@ -51,7 +51,7 @@ The workflow in `.github/workflows/static.yml` deploys the repository root when 
 
 - **Profile photo:** Replace `images/profile.png` with your own image using the same filename, or update the image path and alt text in `index.html`.
 - **Resume:** Replace `resume/resume.pdf` with the latest PDF resume. The page links directly to this file.
-- **Editable resume:** Only a PDF was supplied for this project. An editable DOCX is not included; add it to `resume/` and create a download link in the Hero and Resume sections if you want to offer it.
+- **Editable resume:** Only a PDF was supplied for this project. An editable DOCX is not included; add it to `resume/` and create a download link in the Hero section if you want to offer it.
 - **Personal details:** Update the summary, education, skills, contact links, title strings, and footer directly in `index.html` and `js/script.js`.
 - **Privacy:** To hide the email or phone contact card, change `emailVisible` or `phoneVisible` to `false` near the top of the contact settings in `js/script.js`. Also remove or update any public contact details in `index.html` as needed.
 - **Projects:** Edit the project cards and their repository links in `index.html`. The current project cards intentionally describe planned scope and concepts rather than unverified completed features.
