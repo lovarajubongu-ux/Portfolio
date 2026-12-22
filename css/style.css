@@ -611,6 +611,13 @@ h3 {
   font-size: 15px;
 }
 
+#responsibilities .section-intro {
+  color: #d8b4fe;
+  font-size: clamp(17px, 1.8vw, 19px);
+  font-weight: 500;
+  line-height: 1.6;
+}
+
 .glass-card {
   border: 1px solid var(--line);
   background: linear-gradient(135deg, rgba(23, 31, 51, 0.84), rgba(15, 21, 36, 0.72));
@@ -2112,6 +2119,10 @@ h3 {
 
 :root[data-theme="light"] .section-heading .eyebrow {
   color: #08748f;
+}
+
+:root[data-theme="light"] #responsibilities .section-intro {
+  color: #7046ad;
 }
 
 :root[data-theme="light"] .glass-card {
